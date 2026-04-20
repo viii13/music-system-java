@@ -1,0 +1,108 @@
+/* Main background and base text colors */
+.root {
+    -fx-background-color: #0B0B0B;
+    -fx-text-fill: #F5F5DC;
+    -fx-font-family: 'Segoe UI', sans-serif;
+}
+
+/* Base button style (Red accent) */
+.button {
+    -fx-background-color: #8B0000;
+    -fx-text-fill: #F5F5DC;
+    -fx-background-radius: 10;
+    -fx-font-size: 14px;
+    -fx-padding: 10 20;
+    -fx-cursor: hand;
+    -fx-transition: all 0.3s ease;
+}
+
+.button:hover {
+    -fx-background-color: #B22222;
+    -fx-effect: dropshadow(three-pass-box, #B22222, 10, 0, 0, 0);
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+/* Card style */
+.card {
+    -fx-background-color: linear-gradient(to bottom right, #1A1A1A, #0B0B0B);
+    -fx-background-radius: 20;
+    -fx-padding: 30;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.8), 15, 0, 0, 5);
+}
+
+/* Hover effect for song cards */
+.song-card {
+    -fx-background-color: #1A1A1A;
+    -fx-background-radius: 16;
+    -fx-padding: 15;
+    -fx-cursor: hand;
+}
+
+.song-card:hover {
+    -fx-background-color: #2D0000;
+    -fx-effect: dropshadow(three-pass-box, #8B0000, 15, 0, 0, 0);
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+/* Labels */
+.label {
+    -fx-text-fill: #F5F5DC;
+}
+
+.header-label {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+/* Input fields */
+.text-field, .password-field {
+    -fx-background-color: #1A1A1A;
+    -fx-text-fill: #F5F5DC;
+    -fx-background-radius: 8;
+    -fx-padding: 10;
+    -fx-border-color: #333333;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #8B0000;
+}
+
+/* Custom Grid */
+.grid-pane {
+    -fx-padding: 20;
+    -fx-hgap: 20;
+    -fx-vgap: 20;
+}
+
+/* Now Playing Card */
+.now-playing {
+    -fx-background-color: linear-gradient(to right, #2D0000, #0B0B0B);
+    -fx-background-radius: 20;
+    -fx-padding: 25;
+}
+
+/* Icon Buttons (Mic, Play, etc) */
+.icon-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #F5F5DC;
+    -fx-font-size: 18px;
+}
+
+.icon-button:hover {
+    -fx-text-fill: #B22222;
+    -fx-scale-x: 1.2;
+    -fx-scale-y: 1.2;
+}
+
+/* Mood Tag */
+.mood-tag {
+    -fx-background-color: #8B0000;
+    -fx-text-fill: #F5F5DC;
+    -fx-background-radius: 15;
+    -fx-padding: 5 15;
+    -fx-font-size: 12px;
+}

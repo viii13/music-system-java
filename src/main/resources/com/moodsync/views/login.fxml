@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.text.Text?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml" 
+           fx:controller="com.moodsync.controllers.LoginController"
+           stylesheets="@../styles/styles.css">
+    
+    <VBox alignment="CENTER" spacing="30" maxWidth="400" maxHeight="500" styleClass="card">
+        <VBox alignment="CENTER" spacing="10">
+            <Label text="MoodSync Player" styleClass="header-label" style="-fx-text-fill: #8B0000;"/>
+            <Label text="Log in to your mood" style="-fx-opacity: 0.7;"/>
+        </VBox>
+
+        <VBox spacing="15">
+            <VBox spacing="5">
+                <Label text="Email Address"/>
+                <TextField fx:id="emailField" placeholder="Enter your email"/>
+            </VBox>
+            <VBox spacing="5">
+                <Label text="Password"/>
+                <PasswordField fx:id="passwordField" placeholder="********"/>
+            </VBox>
+        </VBox>
+
+        <VBox spacing="10">
+            <Button text="Login" onAction="#handleLogin" maxWidth="Infinity"/>
+            <Button text="Sign Up" onAction="#handleSignup" maxWidth="Infinity" 
+                    style="-fx-background-color: transparent; -fx-border-color: #8B0000; -fx-border-radius: 10;"/>
+        </VBox>
+        
+        <Label fx:id="errorLabel" style="-fx-text-fill: #FF4444;" managed="false" visible="false"/>
+    </VBox>
+</StackPane>

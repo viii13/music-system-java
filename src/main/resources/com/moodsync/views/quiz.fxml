@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml" 
+           fx:controller="com.moodsync.controllers.QuizController"
+           stylesheets="@../styles/styles.css">
+    
+    <VBox alignment="CENTER" spacing="40" maxWidth="600" styleClass="card">
+        <VBox alignment="CENTER" spacing="10">
+            <Label fx:id="progressLabel" text="Question 1/5" style="-fx-text-fill: #8B0000; -fx-font-weight: bold;"/>
+            <Label fx:id="questionLabel" text="How are you feeling today?" wrapText="true" 
+                   style="-fx-font-size: 20px; -fx-text-alignment: center;"/>
+        </VBox>
+
+        <VBox fx:id="answersContainer" spacing="15" alignment="CENTER">
+            <!-- Answers will be added dynamically -->
+        </VBox>
+        
+        <HBox alignment="CENTER">
+             <ProgressBar fx:id="progressBar" progress="0.2" prefWidth="400" 
+                          style="-fx-accent: #8B0000;"/>
+        </HBox>
+    </VBox>
+</StackPane>
